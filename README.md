@@ -104,8 +104,13 @@ Wallet: [Qubic](https://www.qubic.app/en.html)
 18. **zkrpoof**: support some zero knowledge proofs e.x. Schnorr's proof, factorization proof and so on.
 
 
-## Three Biprimality Tests :
+## Our Research
+
+### PKC 2026: Three Biprimality Tests
 1. [Implementation](./biprimalitytest/README.md).
+
+### PKC 2027: Research Artifacts
+1. [Research artifacts](./research/pkc2027/README.md).
 
 ## Acknowledgments:
 Thanks to 
